@@ -19,7 +19,6 @@ void GameOfLife::draw(sf::RenderWindow& window) const
 	float tileSide = static_cast<float>(window.getSize().x) / static_cast<float>(k_sides.x);
 
 	sf::RectangleShape rectangle(sf::Vector2f{ tileSide, tileSide });
-	rectangle.setFillColor(sf::Color::White);
 	rectangle.setOutlineColor(sf::Color{255, 255, 255, 20});
 	rectangle.setOutlineThickness(window.getSize().x * 0.002);
 
@@ -29,7 +28,7 @@ void GameOfLife::draw(sf::RenderWindow& window) const
 
 		if (GameOfLife::isActive(sf::Vector2i{ x, y }))
 		{
-			rectangle.setFillColor(sf::Color::White);
+			rectangle.setFillColor(sf::Color{ 248,200,220,255 });
 		}
 		else
 		{
